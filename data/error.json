@@ -1,0 +1,104 @@
+{
+  "INVALID_CREDENTIALS": {
+    "status": "error",
+    "message": "Invalid email or password",
+    "code": 401
+  },
+
+  "TOKEN_EXPIRED": {
+    "status": "error",
+    "message": "Access token has expired",
+    "code": 401
+  },
+
+  "TOKEN_INVALID": {
+    "status": "error",
+    "message": "Invalid access token",
+    "code": 401
+  },
+
+  "UNAUTHORIZED": {
+    "status": "error",
+    "message": "You are not authorized to access this resource",
+    "code": 403
+  },
+
+  "ADMIN_ALREADY_EXISTS": {
+    "status": "error",
+    "message": "Admin with this email already exists",
+    "code": 409
+  },
+
+  "EMPLOYEE_NOT_FOUND": {
+    "status": "error",
+    "message": "Employee not found",
+    "code": 404
+  },
+
+  "EMPLOYEE_EXISTS": {
+    "status": "error",
+    "message": "Employee with this email already exists",
+    "code": 409
+  },
+
+  "DEPARTMENT_NOT_FOUND": {
+    "status": "error",
+    "message": "Department not found",
+    "code": 404
+  },
+
+  "DEPARTMENT_EXISTS": {
+    "status": "error",
+    "message": "Department already exists",
+    "code": 409
+  },
+
+  "PROJECT_NOT_FOUND": {
+    "status": "error",
+    "message": "Project not found",
+    "code": 404
+  },
+
+  "PROJECT_EXISTS": {
+    "status": "error",
+    "message": "Project already exists",
+    "code": 409
+  },
+
+  "SERVER_ERROR": {
+    "status": "error",
+    "message": "Something went wrong on the server",
+    "code": 500
+  }
+    ,
+  "EMPLOYEE_INFO_NOT_FOUND": {
+    "status": "error",
+    "message": "Employee info not found",
+    "code": 404
+  },
+
+  "EMPLOYEE_INFO_ALREADY_EXISTS": {
+    "status": "error",
+    "message": "Employee info already exists",
+    "code": 409
+  },
+
+  "EMPLOYEE_INFO_CREATE_FAILED": {
+    "status": "error",
+    "message": "Failed to create employee info",
+    "code": 500
+  },
+
+  "EMPLOYEE_INFO_UPDATE_FAILED": {
+    "status": "error",
+    "message": "Failed to update employee info",
+    "code": 500
+  },
+
+  "EMPLOYEE_INFO_DELETE_FAILED": {
+    "status": "error",
+    "message": "Failed to delete employee info",
+    "code": 500
+  }
+
+}

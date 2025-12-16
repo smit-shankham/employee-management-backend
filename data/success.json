@@ -1,0 +1,146 @@
+{
+  "LOGIN_SUCCESS": {
+    "status": "success",
+    "message": "Login successful",
+    "code": 200
+  },
+
+  "LOGOUT_SUCCESS": {
+    "status": "success",
+    "message": "Logged out successfully",
+    "code": 200
+  },
+
+  "TOKEN_REFRESHED": {
+    "status": "success",
+    "message": "Access token refreshed successfully",
+    "code": 200
+  },
+
+  "ADMIN_CREATED": {
+    "status": "success",
+    "message": "Admin created successfully",
+    "code": 201
+  },
+
+  "EMPLOYEE_LIST": {
+    "status": "success",
+    "message": "Employees retrieved successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_DETAILS": {
+    "status": "success",
+    "message": "Employee retrieved successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_CREATED": {
+    "status": "success",
+    "message": "Employee created successfully",
+    "code": 201
+  },
+
+  "EMPLOYEE_UPDATED": {
+    "status": "success",
+    "message": "Employee updated successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_DELETED": {
+    "status": "success",
+    "message": "Employee deleted successfully",
+    "code": 200
+  },
+
+  "DEPARTMENTS_LIST": {
+    "status": "success",
+    "message": "Departments retrieved successfully",
+    "code": 200
+  },
+
+  "DEPARTMENT_DETAILS": {
+    "status": "success",
+    "message": "Department retrieved successfully",
+    "code": 200
+  },
+
+  "DEPARTMENT_CREATED": {
+    "status": "success",
+    "message": "Department created successfully",
+    "code": 201
+  },
+
+  "DEPARTMENT_UPDATED": {
+    "status": "success",
+    "message": "Department updated successfully",
+    "code": 200
+  },
+
+  "DEPARTMENT_DELETED": {
+    "status": "success",
+    "message": "Department deleted successfully",
+    "code": 200
+  },
+
+  "PROJECT_LIST": {
+    "status": "success",
+    "message": "Projects retrieved successfully",
+    "code": 200
+  },
+
+  "PROJECT_DETAILS": {
+    "status": "success",
+    "message": "Project retrieved successfully",
+    "code": 200
+  },
+
+  "PROJECT_CREATED": {
+    "status": "success",
+    "message": "Project created successfully",
+    "code": 201
+  },
+
+  "PROJECT_UPDATED": {
+    "status": "success",
+    "message": "Project updated successfully",
+    "code": 200
+  },
+
+  "PROJECT_DELETED": {
+    "status": "success",
+    "message": "Project deleted successfully",
+    "code": 200
+  }
+    ,
+  "EMPLOYEE_INFO_LIST": {
+    "status": "success",
+    "message": "All Employee info retrieved successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_INFO_DETAILS": {
+    "status": "success",
+    "message": "Employee info records retrieved successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_INFO_CREATED": {
+    "status": "success",
+    "message": "Employee info created successfully",
+    "code": 201
+  },
+
+  "EMPLOYEE_INFO_UPDATED": {
+    "status": "success",
+    "message": "Employee info updated successfully",
+    "code": 200
+  },
+
+  "EMPLOYEE_INFO_DELETED": {
+    "status": "success",
+    "message": "Employee info deleted successfully",
+    "code": 200
+  }
+
+}
